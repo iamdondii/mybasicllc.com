@@ -3,129 +3,226 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Get In Touch - My Basic LLC</title>
+    <meta name="description" content="Contact MyBasic LLC - Connect with CEO Steward Clinton on LinkedIn. Mobile app development, AI solutions, web design services. Call (404) 477-4512">
+    <title>Contact Us | Connect with MyBasic LLC - LinkedIn</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <nav class="main-nav">
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="main-nav" id="mainNav">
         <div class="nav-container">
-            <div class="logo">MyBasic LLC</div>
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">MyBasic<span class="logo-accent">LLC</span></span>
+            </div>
             <ul class="nav-menu">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="services.html">Services</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active nav-cta">Get Started</a></li>
             </ul>
         </div>
     </nav>
 
-    <header class="page-header">
-        <h1>Get In Touch</h1>
-        <p>We're Here to Help!</p>
+    <!-- Hero Section -->
+    <header class="hero" style="min-height: 50vh;">
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+            <div class="hero-pattern"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title" style="font-size: clamp(2rem, 4vw, 3rem);">
+                Let's Build Something <span class="gradient-text">Amazing Together</span>
+            </h1>
+            <p class="hero-subtitle">
+                Connect with our CEO on LinkedIn or reach out directly for immediate assistance
+            </p>
+        </div>
     </header>
 
-    <div class="container">
-        <section class="section">
-            <p style="font-size: 1.2em;">At MyBasic LLC, we believe in the power of collaboration and communication. Whether you have a question about our services, need support with a project, or want to explore new opportunities, we're here for you. Reach out to us, and let's start a conversation.</p>
-        </section>
-
-        <div class="contact-grid">
-            <div class="contact-info-section">
-                <h2>Contact Information</h2>
-                <div class="contact-detail">
-                    <h3>📞 Phone</h3>
-                    <p><a href="tel:404-477-4512">(404) 477-4512</a></p>
-                </div>
-                
-                <div class="contact-detail">
-                    <h3>📧 Email</h3>
-                    <p><a href="mailto:info@mybasicllc.com">info@mybasicllc.com</a></p>
-                </div>
-                
-                <div class="contact-detail">
-                    <h3>📍 Address</h3>
-                    <p>P.O. Box<br>Marietta, Georgia 30060</p>
-                </div>
-                
-                <div class="contact-detail">
-                    <h3>🕒 Business Hours</h3>
-                    <p>Monday – Friday: 9:00 AM – 4:00 PM<br>
-                    Saturday & Sunday: Closed</p>
-                </div>
+    <!-- Contact Section -->
+    <section class="services-section">
+        <div class="container">
+            <!-- LinkedIn CTA Banner -->
+            <div style="background: linear-gradient(135deg, #0077b5 0%, #0a66c2 100%); padding: 2rem; border-radius: 1.5rem; text-align: center; margin-bottom: 3rem; box-shadow: 0 10px 25px -5px rgb(0 0 0 / 0.2);">
+                <h2 style="color: white; margin-bottom: 1rem;">Connect with Our CEO on LinkedIn</h2>
+                <p style="color: rgba(255,255,255,0.9); font-size: 1.125rem; margin-bottom: 1.5rem;">For direct communication, connect with Steward Clinton on LinkedIn</p>
+                <a href="https://www.linkedin.com/in/ai-app-development-steward-clinton/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-large" style="background: white; color: #0077b5;">
+                    <svg viewBox="0 0 24 24" fill="currentColor" style="width: 1.5rem; height: 1.5rem; margin-right: 0.5rem;">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                    Connect on LinkedIn
+                </a>
             </div>
 
-            <div class="contact-form-section">
-                <h2>Contact Form</h2>
-                <p>Fill out the form below, and a member of our team will get back to you shortly.</p>
-                
-                <form class="contact-form" action="#" method="post">
-                    <div class="form-group">
-                        <label for="name">Name *</label>
-                        <input type="text" id="name" name="name" required>
+            <!-- Contact Grid -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem;">
+                <!-- Contact Info Card -->
+                <div style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);">
+                    <h3 style="margin-bottom: 1.5rem;">Contact Information</h3>
+
+                    <div style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: #f1f5f9; border-radius: 0.5rem; margin-bottom: 1rem;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem; color: #6366f1; flex-shrink: 0;">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <div>
+                            <strong>Phone:</strong><br>
+                            <a href="tel:404-477-4512" style="color: #6366f1; font-weight: 600;">(404) 477-4512</a>
+                        </div>
                     </div>
-                    
-                    <div class="form-group">
-                        <label for="email">Email *</label>
-                        <input type="email" id="email" name="email" required>
+
+                    <div style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: #f1f5f9; border-radius: 0.5rem; margin-bottom: 1rem;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem; color: #6366f1; flex-shrink: 0;">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <div>
+                            <strong>Email:</strong><br>
+                            <a href="mailto:info@mybasicllc.com" style="color: #6366f1; font-weight: 600;">info@mybasicllc.com</a>
+                        </div>
                     </div>
-                    
-                    <div class="form-group">
-                        <label for="phone">Phone</label>
-                        <input type="tel" id="phone" name="phone">
+
+                    <div style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: #f1f5f9; border-radius: 0.5rem;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem; color: #6366f1; flex-shrink: 0;">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <div>
+                            <strong>Location:</strong><br>
+                            Marietta, GA 30060
+                        </div>
                     </div>
-                    
-                    <div class="form-group">
-                        <label for="subject">Subject *</label>
-                        <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <!-- Social Links Card -->
+                <div style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);">
+                    <h3 style="margin-bottom: 1.5rem;">Follow Us</h3>
+                    <div style="display: flex; flex-direction: column; gap: 1rem;">
+                        <a href="https://www.linkedin.com/company/mybasic-llc" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: #0077b5; color: white; border-radius: 0.5rem; transition: transform 0.3s;">
+                            <svg viewBox="0 0 24 24" fill="currentColor" style="width: 2rem; height: 2rem;">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                            <span>Connect on LinkedIn</span>
+                        </a>
+                        <a href="https://www.facebook.com/MyBasicLLC/" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: #1877f2; color: white; border-radius: 0.5rem; transition: transform 0.3s;">
+                            <svg viewBox="0 0 24 24" fill="currentColor" style="width: 2rem; height: 2rem;">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                            <span>Follow on Facebook</span>
+                        </a>
                     </div>
-                    
-                    <div class="form-group">
-                        <label for="message">Message *</label>
-                        <textarea id="message" name="message" rows="6" required></textarea>
-                    </div>
-                    
-                    <button type="submit" class="submit-btn">Send Message</button>
-                </form>
+                </div>
             </div>
         </div>
+    </section>
 
-        <section class="section social-section">
-            <h2>Follow Us</h2>
-            <p>Stay connected with us on social media for the latest updates and insights.</p>
-            
-            <div class="social-links">
-                <a href="https://facebook.com/mybasicllc" target="_blank" class="social-link">
-                    <span>📘</span> Facebook
-                </a>
-                <a href="https://twitter.com/mybasicllc" target="_blank" class="social-link">
-                    <span>🐦</span> Twitter
-                </a>
-                <a href="https://linkedin.com/company/mybasicllc" target="_blank" class="social-link">
-                    <span>💼</span> LinkedIn
-                </a>
-                <a href="https://instagram.com/mybasicllc" target="_blank" class="social-link">
-                    <span>📷</span> Instagram
-                </a>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">MyBasic<span class="logo-accent">LLC</span></span>
+                    </div>
+                    <p>Transforming businesses since 2008.</p>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/company/mybasic-llc" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.facebook.com/MyBasicLLC/" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Mobile Apps</a></li>
+                        <li><a href="services.html">AI Solutions</a></li>
+                        <li><a href="services.html">Web Design</a></li>
+                        <li><a href="services.html">Digital Marketing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy</a></li>
+                        <li><a href="terms.html">Terms</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get In Touch</h4>
+                    <ul class="footer-contact">
+                        <li>(404) 477-4512</li>
+                        <li>info@mybasicllc.com</li>
+                        <li>Marietta, GA 30060</li>
+                    </ul>
+                </div>
             </div>
-        </section>
-
-        <section class="section cta">
-            <h2>Let's Collaborate</h2>
-            <p>Whether you're a small business looking to enhance your digital presence or need innovative AI solutions, MyBasic LLC is your trusted partner. Get in touch today and discover how we can help you achieve your goals.</p>
-            <p><strong>MyBasic LLC – Your Partner in Digital Innovation</strong></p>
-        </section>
-    </div>
-
-    <footer>
-        <div class="footer-content">
-            <p>&copy; 2024 MyBasic LLC - Marietta, Georgia</p>
-            <p>App Development | Digital Marketing | AI Services</p>
-            <div class="footer-links">
-                <a href="privacy.html">Privacy Policy</a> | 
-                <a href="cookie-policy.html">Cookie Policy</a> | 
-                <a href="terms.html">Terms & Conditions</a>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MyBasic LLC. All rights reserved.</p>
             </div>
         </div>
     </footer>
+
+    <!-- AI Chatbot Widget -->
+    <div class="chatbot-widget" id="chatbot">
+        <div class="chatbot-button" id="chatbotButton">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            <span class="chatbot-badge">1</span>
+        </div>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div>
+                    <h4>MyBasic Assistant</h4>
+                    <p>We typically reply in a few minutes</p>
+                </div>
+                <button class="chatbot-close" id="chatbotClose">×</button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="chatbot-message bot">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-content">
+                        <p>Hi! How can I help you today?</p>
+                        <div class="quick-replies">
+                            <button class="quick-reply">Mobile App Development</button>
+                            <button class="quick-reply">AI Solutions</button>
+                            <button class="quick-reply">Get a Quote</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" placeholder="Type your message..." id="chatbotInput">
+                <button id="chatbotSend">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="22" y1="2" x2="11" y2="13"/>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
