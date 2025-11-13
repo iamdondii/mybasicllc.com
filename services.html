@@ -3,90 +3,725 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services - My Basic LLC</title>
+    <meta name="description" content="MyBasic LLC Services - Mobile App Development, AI Solutions, Web Design & Development, Digital Marketing. Trusted since 2008. Call (404) 477-4512">
+    <meta name="keywords" content="mobile app development, iOS apps, Android apps, AI solutions, chatbots, voice agents, web design, digital marketing, SEO, Marietta GA">
+    <title>Our Services | Mobile Apps, AI, Web Design & Marketing - MyBasic LLC</title>
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mybasicllc.com/services.html">
+    <meta property="og:title" content="Our Services | Mobile Apps, AI, Web Design & Marketing">
+    <meta property="og:description" content="Comprehensive digital solutions: Mobile App Development, AI Solutions, Web Design & Digital Marketing. Trusted since 2008.">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://mybasicllc.com/services.html">
+    <meta property="twitter:title" content="Our Services | Mobile Apps, AI, Web Design & Marketing">
+    <meta property="twitter:description" content="Comprehensive digital solutions: Mobile App Development, AI Solutions, Web Design & Digital Marketing. Trusted since 2008.">
+
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Schema.org markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "serviceType": "Digital Services",
+      "provider": {
+        "@type": "Organization",
+        "name": "MyBasic LLC",
+        "url": "https://mybasicllc.com",
+        "telephone": "+1-404-477-4512",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Marietta",
+          "addressRegion": "GA",
+          "postalCode": "30060",
+          "addressCountry": "US"
+        }
+      },
+      "areaServed": "US",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Mobile App Development",
+              "description": "Custom iOS and Android app development for businesses"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Solutions",
+              "description": "AI chatbots, voice agents, and automation tools"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web Design & Development",
+              "description": "Responsive websites and web applications"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Digital Marketing",
+              "description": "SEO, content marketing, social media, and PPC services"
+            }
+          }
+        ]
+      }
+    }
+    </script>
 </head>
 <body>
-    <nav class="main-nav">
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="main-nav" id="mainNav">
         <div class="nav-container">
-            <div class="logo">MyBasic LLC</div>
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">MyBasic<span class="logo-accent">LLC</span></span>
+            </div>
             <ul class="nav-menu">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="services.html" class="active">Services</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="nav-cta">Get Started</a></li>
             </ul>
         </div>
     </nav>
 
-    <header class="page-header">
-        <h1>Our Services</h1>
+    <!-- Hero Section -->
+    <header class="hero" style="min-height: 60vh;">
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+            <div class="hero-pattern"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Comprehensive Digital Solutions
+            </div>
+            <h1 class="hero-title">
+                Services That <span class="gradient-text">Drive Results</span>
+            </h1>
+            <p class="hero-subtitle">
+                From mobile apps to AI solutions, we deliver cutting-edge technology that transforms your business
+            </p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+                <a href="#mobile-apps" class="btn btn-primary btn-large">Explore Services</a>
+                <a href="contact.html" class="btn btn-secondary btn-large">Get a Quote</a>
+            </div>
+        </div>
     </header>
 
-    <div class="container">
-        <section class="section">
-            <p style="font-size: 1.2em;">At MyBasic LLC, we offer comprehensive digital solutions designed to help your business succeed in today's competitive landscape.</p>
-        </section>
-
-        <div class="services-grid">
-            <div class="service-card">
-                <h2>App Development</h2>
-                <p>Our expert team creates customized mobile and web applications tailored to your unique needs. Whether you need an e-commerce platform, a booking system, or any other app, we've got you covered. We turn your ideas into seamless, user-friendly solutions.</p>
+    <!-- Services Overview -->
+    <section class="services-section" style="padding-top: 4rem;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">What We Offer</span>
+                <h2 class="section-title">Our Core Services</h2>
+                <p class="section-description">
+                    We provide end-to-end digital solutions tailored to your business needs
+                </p>
             </div>
 
-            <div class="service-card">
-                <h2>Digital Marketing</h2>
-                <p>Boost your online presence with our comprehensive digital marketing services. From SEO and content marketing to social media management and PPC campaigns, we implement strategies that drive traffic and convert visitors into loyal customers.</p>
-            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                            <line x1="12" y1="18" x2="12.01" y2="18"/>
+                        </svg>
+                    </div>
+                    <h3>Mobile App Development</h3>
+                    <p>Custom iOS and Android applications that engage users and drive business growth</p>
+                    <a href="#mobile-apps" class="service-link">Learn more →</a>
+                </div>
 
-            <div class="service-card">
-                <h2>AI Services</h2>
-                <p>Unlock the potential of artificial intelligence with our innovative AI solutions. We offer AI-powered tools and services that streamline operations, enhance customer experiences, and provide valuable insights for your business.</p>
+                <div class="service-card">
+                    <div class="service-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                            <path d="M9 10h.01M12 10h.01M15 10h.01"/>
+                        </svg>
+                    </div>
+                    <h3>AI Solutions</h3>
+                    <p>Intelligent chatbots, voice agents, and automation tools that work 24/7</p>
+                    <a href="#ai-solutions" class="service-link">Learn more →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3>Web Design & Development</h3>
+                    <p>Beautiful, responsive websites that convert visitors into customers</p>
+                    <a href="#web-design" class="service-link">Learn more →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 3v18h18"/>
+                            <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"/>
+                        </svg>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Data-driven strategies that boost visibility and drive qualified traffic</p>
+                    <a href="#digital-marketing" class="service-link">Learn more →</a>
+                </div>
             </div>
         </div>
+    </section>
 
-        <section class="section">
-            <h2>Digital Marketing Services</h2>
-            
-            <h3>Our Digital Marketing Services Include:</h3>
-            <ul>
-                <li><strong>SEO (Search Engine Optimization):</strong> Improve your website's visibility on search engines to attract more organic traffic.</li>
-                <li><strong>Content Marketing:</strong> Create valuable, relevant content to engage and inform your audience.</li>
-                <li><strong>Social Media Management:</strong> Build and maintain a strong social media presence on platforms like Facebook, Instagram, Twitter, and LinkedIn. AI services available for Social Media Management.</li>
-                <li><strong>PPC (Pay-Per-Click) Advertising):</strong> Run targeted ad campaigns that maximize your ROI.</li>
-                <li><strong>Email Marketing:</strong> Keep your customers informed and engaged with regular updates and promotions.</li>
-            </ul>
-        </section>
+    <!-- Mobile App Development - Detailed Section -->
+    <section id="mobile-apps" class="services-section" style="background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);">
+        <div class="container">
+            <div class="service-detail-layout">
+                <div class="service-detail-content">
+                    <span class="section-badge">Mobile Development</span>
+                    <h2 style="font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 1.5rem;">Build Your Dream Mobile App</h2>
+                    <p style="font-size: 1.125rem; color: #64748b; margin-bottom: 2rem;">
+                        Transform your business idea into a powerful mobile application. We create native iOS and Android apps, as well as cross-platform solutions that deliver exceptional user experiences.
+                    </p>
 
-        <section class="section">
-            <h2>AI Services Details</h2>
-            
-            <h3>Our AI Services Include:</h3>
-            <ul>
-                <li><strong>Calling Agents (Inbound/outbound):</strong> Automate routine calls and ensure 24/7 availability. Perfect for businesses like law firms needing after-hours client intake or appointment scheduling.</li>
-                <li><strong>Chat Agents:</strong> Provide instant responses to customer inquiries, enhance user experience, and reduce wait times. Ideal for catering businesses handling large volumes of inquiries about menus and orders.</li>
-            </ul>
+                    <div style="display: grid; gap: 1.5rem;">
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">iOS & Android Development</h4>
+                                <p style="color: #64748b;">Native apps built with Swift, Kotlin, and React Native for optimal performance across all devices</p>
+                            </div>
+                        </div>
 
-            <p>Imagine a law firm using our AI calling agents to handle after-hours client calls, ensuring no potential client is missed. Or a catering business utilizing our AI chat agents to quickly respond to customer questions about catering options and pricing, freeing up staff to focus on event preparations.</p>
-        </section>
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">E-Commerce Mobile Apps</h4>
+                                <p style="color: #64748b;">Complete shopping experiences with secure payments, product catalogs, and order management</p>
+                            </div>
+                        </div>
 
-        <div class="contact-info-box">
-            <h3>Ready to Get Started?</h3>
-            <p><strong>Phone:</strong> <a href="tel:404-477-4512">(404) 477-4512</a></p>
-            <p><strong>Email:</strong> <a href="mailto:info@mybasicllc.com">info@mybasicllc.com</a></p>
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Booking & Scheduling Apps</h4>
+                                <p style="color: #64748b;">Streamline appointments, reservations, and bookings with intuitive mobile interfaces</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Custom Business Apps</h4>
+                                <p style="color: #64748b;">Tailored solutions for your unique business processes, from CRM to inventory management</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 2rem; padding: 1.5rem; background: white; border-radius: 1rem; border-left: 4px solid #667eea;">
+                        <h4 style="margin-bottom: 0.75rem;">Perfect For:</h4>
+                        <p style="color: #64748b; margin: 0;">Startups launching their first app, established businesses digitizing operations, e-commerce stores expanding to mobile, service providers needing booking systems</p>
+                    </div>
+                </div>
+            </div>
         </div>
-    </div>
+    </section>
 
-    <footer>
-        <div class="footer-content">
-            <p>&copy; 2024 MyBasic LLC - Marietta, Georgia</p>
-            <p>App Development | Digital Marketing | AI Services</p>
-            <div class="footer-links">
-                <a href="privacy.html">Privacy Policy</a> | 
-                <a href="cookie-policy.html">Cookie Policy</a> | 
-                <a href="terms.html">Terms & Conditions</a>
+    <!-- AI Solutions - Detailed Section -->
+    <section id="ai-solutions" class="services-section">
+        <div class="container">
+            <div class="service-detail-layout">
+                <div class="service-detail-content">
+                    <span class="section-badge">Artificial Intelligence</span>
+                    <h2 style="font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 1.5rem;">AI-Powered Business Automation</h2>
+                    <p style="font-size: 1.125rem; color: #64748b; margin-bottom: 2rem;">
+                        Leverage the power of artificial intelligence to automate customer service, streamline operations, and provide 24/7 support. Our AI solutions work tirelessly so you don't have to.
+                    </p>
+
+                    <div style="display: grid; gap: 1.5rem;">
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Intelligent Chatbots</h4>
+                                <p style="color: #64748b;">AI-powered chat agents that handle customer inquiries, answer questions, and qualify leads instantly. Perfect for catering businesses, e-commerce stores, and service providers handling high volumes of inquiries.</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Voice Agents (Inbound/Outbound)</h4>
+                                <p style="color: #64748b;">Automated calling agents that handle after-hours client intake, appointment scheduling, and customer follow-ups. Ideal for law firms, medical practices, and professional services needing 24/7 availability.</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Business Process Automation</h4>
+                                <p style="color: #64748b;">Streamline repetitive tasks, data entry, and workflow management with intelligent automation that learns and adapts to your business needs</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <polyline points="12 6 12 12 16 14"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">24/7 Customer Support</h4>
+                                <p style="color: #64748b;">Never miss a customer inquiry with AI that works around the clock, handling common questions and escalating complex issues to your team</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 2rem; padding: 1.5rem; background: linear-gradient(135deg, #f093fb15 0%, #f5576c15 100%); border-radius: 1rem; border: 1px solid #f093fb;">
+                        <h4 style="margin-bottom: 0.75rem;">Real-World Example:</h4>
+                        <p style="color: #64748b; margin: 0;">
+                            <strong>Law Firm:</strong> Our AI calling agent handles after-hours client calls, ensuring no potential client is missed. The AI collects case details, schedules consultations, and notifies attorneys instantly.<br><br>
+                            <strong>Catering Business:</strong> AI chat agents respond to customer questions about menus, pricing, and availability in seconds, freeing up your team to focus on event preparation and delivery.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Web Design & Development - Detailed Section -->
+    <section id="web-design" class="services-section" style="background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);">
+        <div class="container">
+            <div class="service-detail-layout">
+                <div class="service-detail-content">
+                    <span class="section-badge">Web Development</span>
+                    <h2 style="font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 1.5rem;">Beautiful, High-Performance Websites</h2>
+                    <p style="font-size: 1.125rem; color: #64748b; margin-bottom: 2rem;">
+                        Your website is your digital storefront. We create stunning, responsive websites that not only look great but convert visitors into customers. Every site is optimized for speed, SEO, and user experience.
+                    </p>
+
+                    <div style="display: grid; gap: 1.5rem;">
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Responsive Design</h4>
+                                <p style="color: #64748b;">Mobile-first websites that look perfect on every device, from smartphones to 4K displays. Fast loading times and smooth interactions guaranteed.</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">E-Commerce Platforms</h4>
+                                <p style="color: #64748b;">Full-featured online stores with secure checkout, inventory management, customer accounts, and integrated payment processing</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Custom Web Applications</h4>
+                                <p style="color: #64748b;">Complex web apps tailored to your business needs - from dashboards and portals to SaaS platforms and management systems</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Corporate Websites</h4>
+                                <p style="color: #64748b;">Professional business websites that establish credibility, showcase your services, and generate qualified leads</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Performance Optimization</h4>
+                                <p style="color: #64748b;">Lightning-fast load times, SEO optimization, and Core Web Vitals excellence for better search rankings and user experience</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 2rem; padding: 1.5rem; background: white; border-radius: 1rem; border-left: 4px solid #4facfe;">
+                        <h4 style="margin-bottom: 0.75rem;">What You Get:</h4>
+                        <p style="color: #64748b; margin: 0;">Custom design, responsive layout, SEO optimization, SSL security, Google Analytics integration, content management, ongoing support, and training</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Marketing - Detailed Section -->
+    <section id="digital-marketing" class="services-section">
+        <div class="container">
+            <div class="service-detail-layout">
+                <div class="service-detail-content">
+                    <span class="section-badge">Digital Marketing</span>
+                    <h2 style="font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 1.5rem;">Drive Traffic, Generate Leads, Grow Revenue</h2>
+                    <p style="font-size: 1.125rem; color: #64748b; margin-bottom: 2rem;">
+                        A great website is only valuable if people can find it. Our data-driven digital marketing strategies boost your online visibility, attract qualified traffic, and convert visitors into paying customers.
+                    </p>
+
+                    <div style="display: grid; gap: 1.5rem;">
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <circle cx="11" cy="11" r="8"/>
+                                        <path d="m21 21-4.35-4.35"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">SEO (Search Engine Optimization)</h4>
+                                <p style="color: #64748b;">Improve your website's visibility on Google and other search engines. We optimize your content, technical SEO, and build quality backlinks to attract organic traffic that converts.</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Content Marketing</h4>
+                                <p style="color: #64748b;">Engage your audience with valuable blog posts, articles, videos, and infographics. We create content that educates, informs, and drives action.</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Social Media Management</h4>
+                                <p style="color: #64748b;">Build and maintain a strong social media presence on Facebook, Instagram, LinkedIn, and Twitter. We create engaging posts, run campaigns, and grow your follower base. AI-powered automation available.</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <line x1="12" y1="16" x2="12" y2="12"/>
+                                        <line x1="12" y1="8" x2="12.01" y2="8"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">PPC (Pay-Per-Click) Advertising</h4>
+                                <p style="color: #64748b;">Run targeted Google Ads, Facebook Ads, and LinkedIn campaigns that maximize your ROI. We handle strategy, ad creation, targeting, and ongoing optimization.</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="flex-shrink: 0;">
+                                <div style="width: 3rem; height: 3rem; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.5rem; height: 1.5rem;">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                        <polyline points="22,6 12,13 2,6"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Email Marketing</h4>
+                                <p style="color: #64748b;">Keep your customers engaged with regular newsletters, promotional campaigns, and automated email sequences that nurture leads and drive repeat business.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 2rem; padding: 1.5rem; background: linear-gradient(135deg, #fa709a15 0%, #fee14015 100%); border-radius: 1rem; border: 1px solid #fa709a;">
+                        <h4 style="margin-bottom: 0.75rem;">Our Approach:</h4>
+                        <p style="color: #64748b; margin: 0;">We start with research and strategy, identify your target audience, create compelling content, launch campaigns across multiple channels, track performance with analytics, and continuously optimize for better results.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 style="font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1rem;">Ready to Transform Your Business?</h2>
+                <p style="font-size: 1.25rem; margin-bottom: 2rem; opacity: 0.95;">
+                    Let's discuss your project and create a custom solution that drives real results
+                </p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="contact.html" class="btn btn-primary btn-large" style="background: white; color: #6366f1;">
+                        Get a Free Consultation
+                    </a>
+                    <a href="tel:404-477-4512" class="btn btn-secondary btn-large" style="border-color: white; color: white;">
+                        Call (404) 477-4512
+                    </a>
+                </div>
+                <p style="margin-top: 1.5rem; opacity: 0.8;">
+                    💡 <strong>Free consultation</strong> • <strong>Custom quotes</strong> • <strong>Flexible payment options</strong>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Client Success Stories</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-description">
+                    Real results from real businesses we've helped grow
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span>⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="testimonial-text">
+                        "MyBasic LLC developed a custom booking app for our salon chain that has transformed how we manage appointments. Customer satisfaction is up 40% and we've reduced no-shows by 60%."
+                    </p>
+                    <div class="testimonial-author">
+                        <strong>Sarah Johnson</strong>
+                        <span>Owner, Elegant Beauty Salons</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span>⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="testimonial-text">
+                        "The AI chatbot they built for our catering business handles 80% of customer inquiries automatically. We've increased quote requests by 150% while freeing our team to focus on events."
+                    </p>
+                    <div class="testimonial-author">
+                        <strong>Michael Chen</strong>
+                        <span>CEO, Premium Catering Co</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span>⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="testimonial-text">
+                        "Our new website and SEO strategy from MyBasic LLC has tripled our organic traffic in just 6 months. We're now ranking #1 for our top keywords and getting qualified leads daily."
+                    </p>
+                    <div class="testimonial-author">
+                        <strong>David Martinez</strong>
+                        <span>Marketing Director, TechStart Inc</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">MyBasic<span class="logo-accent">LLC</span></span>
+                    </div>
+                    <p>Transforming businesses since 2008.</p>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/company/mybasic-llc" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.facebook.com/MyBasicLLC/" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#mobile-apps">Mobile Apps</a></li>
+                        <li><a href="#ai-solutions">AI Solutions</a></li>
+                        <li><a href="#web-design">Web Design</a></li>
+                        <li><a href="#digital-marketing">Digital Marketing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy</a></li>
+                        <li><a href="terms.html">Terms</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get In Touch</h4>
+                    <ul class="footer-contact">
+                        <li>(404) 477-4512</li>
+                        <li>info@mybasicllc.com</li>
+                        <li>Marietta, GA 30060</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MyBasic LLC. All rights reserved.</p>
             </div>
         </div>
     </footer>
+
+    <!-- AI Chatbot Widget -->
+    <div class="chatbot-widget" id="chatbot">
+        <div class="chatbot-button" id="chatbotButton">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            <span class="chatbot-badge">1</span>
+        </div>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div>
+                    <h4>MyBasic Assistant</h4>
+                    <p>We typically reply in a few minutes</p>
+                </div>
+                <button class="chatbot-close" id="chatbotClose">×</button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="chatbot-message bot">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-content">
+                        <p>Hi! How can I help you today?</p>
+                        <div class="quick-replies">
+                            <button class="quick-reply">Mobile App Development</button>
+                            <button class="quick-reply">AI Solutions</button>
+                            <button class="quick-reply">Get a Quote</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" placeholder="Type your message..." id="chatbotInput">
+                <button id="chatbotSend">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="22" y1="2" x2="11" y2="13"/>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>

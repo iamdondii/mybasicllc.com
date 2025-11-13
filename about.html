@@ -3,51 +3,400 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - My Basic LLC</title>
+    <meta name="description" content="About MyBasic LLC - Atlanta's premier technology partner since 2008. Specializing in mobile app development, AI solutions, web design, and digital marketing.">
+    <meta name="keywords" content="about MyBasic LLC, Atlanta technology company, app development since 2008, AI solutions Georgia">
+    <title>About Us | MyBasic LLC - Innovating Since 2008</title>
+
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <nav class="main-nav">
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="main-nav" id="mainNav">
         <div class="nav-container">
-            <div class="logo">MyBasic LLC</div>
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">MyBasic<span class="logo-accent">LLC</span></span>
+            </div>
             <ul class="nav-menu">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="services.html">Services</a></li>
-                <li><a href="about.html" class="active">About Us</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html" class="nav-cta">Get Started</a></li>
             </ul>
         </div>
     </nav>
 
-    <header class="page-header">
-        <h1>About Us</h1>
+    <!-- Hero Section -->
+    <header class="hero" style="min-height: 60vh;">
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+            <div class="hero-pattern"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Established 2008
+            </div>
+            <h1 class="hero-title" style="font-size: clamp(2rem, 4vw, 3.5rem);">
+                <span class="gradient-text">17+ Years</span> of Digital Excellence
+            </h1>
+            <p class="hero-subtitle">
+                Empowering businesses with innovative technology solutions in Atlanta and beyond
+            </p>
+        </div>
     </header>
 
-    <div class="container">
-        <section class="section">
-            <h2>About MyBasic LLC</h2>
-            <p>MyBasic LLC is your trusted partner in digital innovation, based in Marietta, Georgia. We specialize in empowering small businesses through cutting-edge technology solutions including app development, strategic digital marketing, and advanced AI services.</p>
-            
-            <p>Founded with a mission to help businesses thrive in the digital age, we bring years of expertise and a commitment to delivering results that matter. Our team of professionals is dedicated to understanding your unique needs and creating customized solutions that drive growth and success.</p>
-
-            <div class="contact-info-box">
-                <h3>Get in Touch</h3>
-                <p><strong>Phone:</strong> <a href="tel:404-477-4512">(404) 477-4512</a></p>
-                <p><strong>Email:</strong> <a href="mailto:info@mybasicllc.com">info@mybasicllc.com</a></p>
+    <!-- Our Story Section -->
+    <section style="padding: 6rem 0; background: white;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Story</span>
+                <h2 class="section-title">Building the Future Since <span class="gradient-text">2008</span></h2>
             </div>
-        </section>
-    </div>
 
-    <footer>
-        <div class="footer-content">
-            <p>&copy; 2024 MyBasic LLC - Marietta, Georgia</p>
-            <p>App Development | Digital Marketing | AI Services</p>
-            <div class="footer-links">
-                <a href="privacy.html">Privacy Policy</a> | 
-                <a href="cookie-policy.html">Cookie Policy</a> | 
-                <a href="terms.html">Terms & Conditions</a>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; align-items: center;">
+                <div>
+                    <p style="font-size: 1.125rem; line-height: 1.8; color: #64748b; margin-bottom: 1.5rem;">
+                        Founded in <strong style="color: #6366f1;">2008</strong>, MyBasic LLC has grown from a small startup to Atlanta's trusted technology partner. Our journey began with a simple mission: to help businesses harness the power of technology to achieve their goals.
+                    </p>
+                    <p style="font-size: 1.125rem; line-height: 1.8; color: #64748b; margin-bottom: 1.5rem;">
+                        Over the past 17 years, we've delivered <strong style="color: #6366f1;">500+ successful projects</strong>, helped hundreds of businesses transform their digital presence, and stayed at the forefront of technological innovation.
+                    </p>
+                    <p style="font-size: 1.125rem; line-height: 1.8; color: #64748b;">
+                        Today, we specialize in mobile app development, AI solutions, web design, and digital marketing—serving clients from startups to established enterprises across multiple industries.
+                    </p>
+                </div>
+
+                <div style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%); padding: 3rem; border-radius: 1.5rem;">
+                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem;">
+                        <div style="text-align: center;">
+                            <div style="font-size: 3rem; font-weight: 800; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 0.5rem;">2008</div>
+                            <div style="color: #64748b; font-weight: 600;">Founded</div>
+                        </div>
+                        <div style="text-align: center;">
+                            <div style="font-size: 3rem; font-weight: 800; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 0.5rem;">500+</div>
+                            <div style="color: #64748b; font-weight: 600;">Projects</div>
+                        </div>
+                        <div style="text-align: center;">
+                            <div style="font-size: 3rem; font-weight: 800; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 0.5rem;">98%</div>
+                            <div style="color: #64748b; font-weight: 600;">Satisfaction</div>
+                        </div>
+                        <div style="text-align: center;">
+                            <div style="font-size: 3rem; font-weight: 800; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 0.5rem;">17+</div>
+                            <div style="color: #64748b; font-weight: 600;">Years</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Values Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Mission & Values</span>
+                <h2 class="section-title">What Drives Us</h2>
+                <p class="section-subtitle">Our commitment to excellence, innovation, and client success</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                <div style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);">
+                    <div style="width: 4rem; height: 4rem; background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%); border-radius: 1rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; font-size: 2rem;">🎯</div>
+                    <h3 style="color: #0f172a; margin-bottom: 1rem;">Our Mission</h3>
+                    <p style="color: #64748b; line-height: 1.8;">To empower businesses with innovative technology solutions that drive growth, efficiency, and competitive advantage in the digital age.</p>
+                </div>
+
+                <div style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);">
+                    <div style="width: 4rem; height: 4rem; background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%); border-radius: 1rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; font-size: 2rem;">💡</div>
+                    <h3 style="color: #0f172a; margin-bottom: 1rem;">Innovation First</h3>
+                    <p style="color: #64748b; line-height: 1.8;">We stay ahead of technology trends, continuously learning and adapting to bring you cutting-edge solutions that keep you competitive.</p>
+                </div>
+
+                <div style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);">
+                    <div style="width: 4rem; height: 4rem; background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%); border-radius: 1rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; font-size: 2rem;">🤝</div>
+                    <h3 style="color: #0f172a; margin-bottom: 1rem;">Client Partnership</h3>
+                    <p style="color: #64748b; line-height: 1.8;">Your success is our success. We build long-term relationships based on trust, transparency, and delivering measurable results.</p>
+                </div>
+
+                <div style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);">
+                    <div style="width: 4rem; height: 4rem; background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%); border-radius: 1rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; font-size: 2rem;">⚡</div>
+                    <h3 style="color: #0f172a; margin-bottom: 1rem;">Quality Excellence</h3>
+                    <p style="color: #64748b; line-height: 1.8;">We maintain the highest standards in every project, ensuring robust, scalable, and user-friendly solutions that stand the test of time.</p>
+                </div>
+
+                <div style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);">
+                    <div style="width: 4rem; height: 4rem; background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%); border-radius: 1rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; font-size: 2rem;">🌍</div>
+                    <h3 style="color: #0f172a; margin-bottom: 1rem;">Local Commitment</h3>
+                    <p style="color: #64748b; line-height: 1.8;">Proudly based in Atlanta, we're committed to supporting local businesses and contributing to our community's economic growth.</p>
+                </div>
+
+                <div style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);">
+                    <div style="width: 4rem; height: 4rem; background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%); border-radius: 1rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; font-size: 2rem;">🚀</div>
+                    <h3 style="color: #0f172a; margin-bottom: 1rem;">Results Driven</h3>
+                    <p style="color: #64748b; line-height: 1.8;">We focus on outcomes that matter—increased revenue, improved efficiency, and measurable ROI for every investment you make with us.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section style="padding: 6rem 0; background: white;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Journey</span>
+                <h2 class="section-title">17 Years of <span class="gradient-text">Growth & Innovation</span></h2>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div style="border-left: 3px solid #6366f1; padding-left: 2rem; margin-left: 1rem; position: relative;">
+
+                    <div style="margin-bottom: 3rem; position: relative;">
+                        <div style="position: absolute; left: -2.75rem; width: 1.5rem; height: 1.5rem; background: #6366f1; border-radius: 50%; border: 3px solid white; box-shadow: 0 0 0 3px #6366f1;"></div>
+                        <h4 style="color: #6366f1; font-size: 1.5rem; margin-bottom: 0.5rem;">2008</h4>
+                        <h5 style="color: #0f172a; font-size: 1.25rem; margin-bottom: 0.5rem;">The Beginning</h5>
+                        <p style="color: #64748b;">MyBasic LLC was founded with a vision to help small businesses leverage technology for growth and success.</p>
+                    </div>
+
+                    <div style="margin-bottom: 3rem; position: relative;">
+                        <div style="position: absolute; left: -2.75rem; width: 1.5rem; height: 1.5rem; background: #6366f1; border-radius: 50%; border: 3px solid white; box-shadow: 0 0 0 3px #6366f1;"></div>
+                        <h4 style="color: #6366f1; font-size: 1.5rem; margin-bottom: 0.5rem;">2010-2015</h4>
+                        <h5 style="color: #0f172a; font-size: 1.25rem; margin-bottom: 0.5rem;">Expansion & Growth</h5>
+                        <p style="color: #64748b;">Expanded our services to include mobile app development and digital marketing, serving over 200 clients across various industries.</p>
+                    </div>
+
+                    <div style="margin-bottom: 3rem; position: relative;">
+                        <div style="position: absolute; left: -2.75rem; width: 1.5rem; height: 1.5rem; background: #6366f1; border-radius: 50%; border: 3px solid white; box-shadow: 0 0 0 3px #6366f1;"></div>
+                        <h4 style="color: #6366f1; font-size: 1.5rem; margin-bottom: 0.5rem;">2016-2020</h4>
+                        <h5 style="color: #0f172a; font-size: 1.25rem; margin-bottom: 0.5rem;">Innovation Era</h5>
+                        <p style="color: #64748b;">Pioneered AI integration and automation solutions, helping businesses streamline operations and enhance customer experience.</p>
+                    </div>
+
+                    <div style="margin-bottom: 3rem; position: relative;">
+                        <div style="position: absolute; left: -2.75rem; width: 1.5rem; height: 1.5rem; background: #6366f1; border-radius: 50%; border: 3px solid white; box-shadow: 0 0 0 3px #6366f1;"></div>
+                        <h4 style="color: #6366f1; font-size: 1.5rem; margin-bottom: 0.5rem;">2021-Present</h4>
+                        <h5 style="color: #0f172a; font-size: 1.25rem; margin-bottom: 0.5rem;">Leading the Future</h5>
+                        <p style="color: #64748b;">Delivering cutting-edge AI solutions, advanced mobile apps, and comprehensive digital strategies to businesses nationwide.</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-section">
+        <div class="container">
+            <div class="why-content">
+                <div class="why-text">
+                    <span class="section-tag">Why MyBasic LLC</span>
+                    <h2 class="section-title">Your Trusted Technology Partner</h2>
+                    <p>With 17 years of proven expertise and hundreds of successful projects, we understand what it takes to deliver exceptional results in today's digital landscape.</p>
+
+                    <div class="why-features">
+                        <div class="why-feature">
+                            <div class="why-feature-icon">✓</div>
+                            <div>
+                                <h4>17+ Years of Excellence</h4>
+                                <p>Nearly two decades of delivering innovative solutions across multiple industries</p>
+                            </div>
+                        </div>
+                        <div class="why-feature">
+                            <div class="why-feature-icon">✓</div>
+                            <div>
+                                <h4>500+ Projects Delivered</h4>
+                                <p>Extensive portfolio spanning mobile apps, AI solutions, web design, and marketing</p>
+                            </div>
+                        </div>
+                        <div class="why-feature">
+                            <div class="why-feature-icon">✓</div>
+                            <div>
+                                <h4>98% Client Satisfaction</h4>
+                                <p>Long-term relationships built on trust, quality, and measurable results</p>
+                            </div>
+                        </div>
+                        <div class="why-feature">
+                            <div class="why-feature-icon">✓</div>
+                            <div>
+                                <h4>Atlanta-Based Excellence</h4>
+                                <p>Local expertise with a commitment to supporting our community</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-visual">
+                    <div class="stats-card">
+                        <div class="stats-item">
+                            <div class="stats-number">17+</div>
+                            <div class="stats-label">Years in Business</div>
+                        </div>
+                        <div class="stats-item">
+                            <div class="stats-number">500+</div>
+                            <div class="stats-label">Projects Completed</div>
+                        </div>
+                        <div class="stats-item">
+                            <div class="stats-number">98%</div>
+                            <div class="stats-label">Client Satisfaction</div>
+                        </div>
+                        <div class="stats-item">
+                            <div class="stats-number">24/7</div>
+                            <div class="stats-label">Support Available</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Work Together?</h2>
+                <p>Let's discuss how our 17 years of expertise can help transform your business. Get in touch today.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-large">Start Your Project</a>
+                    <a href="tel:404-477-4512" class="btn btn-secondary btn-large">Call (404) 477-4512</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">MyBasic<span class="logo-accent">LLC</span></span>
+                    </div>
+                    <p>Transforming businesses through innovative technology solutions since 2008.</p>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/company/mybasic-llc" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.facebook.com/MyBasicLLC/" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#mobile-apps">Mobile App Development</a></li>
+                        <li><a href="services.html#ai-services">AI Solutions</a></li>
+                        <li><a href="services.html#web-design">Web Design</a></li>
+                        <li><a href="services.html#digital-marketing">Digital Marketing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Get In Touch</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            Marietta, GA 30060
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            (404) 477-4512
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            info@mybasicllc.com
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 MyBasic LLC. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="privacy.html">Privacy</a>
+                    <span>•</span>
+                    <a href="cookie-policy.html">Cookies</a>
+                    <span>•</span>
+                    <a href="terms.html">Terms</a>
+                </div>
             </div>
         </div>
     </footer>
+
+    <!-- AI Chatbot Widget -->
+    <div class="chatbot-widget" id="chatbot">
+        <div class="chatbot-button" id="chatbotButton">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            <span class="chatbot-badge">1</span>
+        </div>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div>
+                    <h4>MyBasic Assistant</h4>
+                    <p>We typically reply in a few minutes</p>
+                </div>
+                <button class="chatbot-close" id="chatbotClose">×</button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="chatbot-message bot">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-content">
+                        <p>Hi! I'm your MyBasic assistant. How can I help you today?</p>
+                        <div class="quick-replies">
+                            <button class="quick-reply">Mobile App Development</button>
+                            <button class="quick-reply">AI Solutions</button>
+                            <button class="quick-reply">Get a Quote</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" placeholder="Type your message..." id="chatbotInput">
+                <button id="chatbotSend">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="22" y1="2" x2="11" y2="13"/>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
